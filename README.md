@@ -21,7 +21,7 @@ Merancang strategi pemasaran dan model bisnis layanan pemesanan transportasi ber
 Peta kualitatif, 2024–2026. Sintesis dari APJII (2026), Aritenang (2024), dan Perpres 27/2026.
 
 ## Video demonstrasi
-[tempel tautan YouTube di sini]
+https://youtu.be/wtv3_XWFlsg?si=js4P3NlJz9_rI3_m
 
 ## Isi berkas
 | Berkas | Isi |
